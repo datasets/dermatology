@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/dermatology"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Nearly all of the 366 patients had red, scaly skin, whichever of six look-alike diseases they had, so telling them apart takes a biopsy. Psoriasis is the most common, with 112 cases. Each patient has 12 clinical and 22 microscope features scored 0 to 3, from a medical school in Ankara, Turkey; it is used to train models that diagnose skin disease.
+Nearly all of the 366 patients had red, scaly skin, whichever of six look-alike diseases they had, so telling them apart takes a biopsy. Psoriasis is the most common, with 112 cases. Each patient has 10 clinical and 22 microscope features scored 0 to 3, plus age and family history, from a medical school in Ankara, Turkey; it is used to train models that diagnose skin disease.
 
 ## Data
 

@@ -1,5 +1,7 @@
 {
     "name": "dermatology",
+    "title": "Skin disease diagnosis (dermatology)",
+    "description": "Nearly all of the 366 patients had red, scaly skin, whichever of six look-alike diseases they had, so telling them apart takes a biopsy. Psoriasis is the most common, with 112 cases. Each patient has 12 clinical and 22 microscope features scored 0 to 3, from a medical school in Ankara, Turkey; it is used to train models that diagnose skin disease.",
     "resources": [
         {
             "schema": {
@@ -227,7 +229,6 @@
             "path": "data/dermatology.csv"
         }
     ],
-    "title": "Dermatology",
     "licenses": [
         {
             "title": "Open Data Commons Public Domain Dedication and Licence (PDDL)",
@@ -239,6 +240,99 @@
         {
             "title": "OpenML - dermatology",
             "path": "https://www.openml.org/d/35"
+        }
+    ],
+    "views": [
+        {
+            "name": "cases-by-disease",
+            "title": "Psoriasis accounts for three in ten of the cases",
+            "description": "Number of patients diagnosed with each of the six diseases.",
+            "resourceName": "dermatology",
+            "specType": "plot",
+            "spec": {
+                "height": 260,
+                "marginLeft": 170,
+                "x": {
+                    "domain": [
+                        0,
+                        120
+                    ],
+                    "label": "Patients",
+                    "grid": true
+                },
+                "y": {
+                    "label": null
+                },
+                "marks": [
+                    {
+                        "type": "barX",
+                        "staticData": [
+                            {
+                                "disease": "Psoriasis",
+                                "n": 112
+                            },
+                            {
+                                "disease": "Lichen planus",
+                                "n": 72
+                            },
+                            {
+                                "disease": "Seborrheic dermatitis",
+                                "n": 61
+                            },
+                            {
+                                "disease": "Chronic dermatitis",
+                                "n": 52
+                            },
+                            {
+                                "disease": "Pityriasis rosea",
+                                "n": 49
+                            },
+                            {
+                                "disease": "Pityriasis rubra pilaris",
+                                "n": 20
+                            }
+                        ],
+                        "x": "n",
+                        "y": "disease",
+                        "fill": "#111827",
+                        "sort": "n"
+                    },
+                    {
+                        "type": "text",
+                        "staticData": [
+                            {
+                                "disease": "Psoriasis",
+                                "n": 112
+                            },
+                            {
+                                "disease": "Lichen planus",
+                                "n": 72
+                            },
+                            {
+                                "disease": "Seborrheic dermatitis",
+                                "n": 61
+                            },
+                            {
+                                "disease": "Chronic dermatitis",
+                                "n": 52
+                            },
+                            {
+                                "disease": "Pityriasis rosea",
+                                "n": 49
+                            },
+                            {
+                                "disease": "Pityriasis rubra pilaris",
+                                "n": 20
+                            }
+                        ],
+                        "x": "n",
+                        "y": "disease",
+                        "text": "n",
+                        "textAnchor": "start",
+                        "dx": 4
+                    }
+                ]
+            }
         }
     ]
 }

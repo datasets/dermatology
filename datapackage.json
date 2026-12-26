@@ -206,7 +206,7 @@
                     },
                     {
                         "type": "integer",
-                        "description": "",
+                        "description": "Age of the patient in years. Empty for the 8 patients whose age the source marks as missing. One patient has age 0 in the source file, which may be an infant or an unrecorded age; it is kept as the source gives it.",
                         "format": "default",
                         "name": "age"
                     },

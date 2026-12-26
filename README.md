@@ -44,6 +44,7 @@ Data is located in directory `data`
 
 #### Age:
 * Represents the age of the patient
+* Empty for the 8 patients whose age the source marks as missing (`?`). One patient (a psoriasis case) has age 0 in the source file; the source does not say whether that is an infant or an unrecorded age, so it is kept as 0.
 
 #### All other attributes:
 * 0: feature not present

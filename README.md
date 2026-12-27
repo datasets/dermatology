@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/dermatology"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Nearly all of the 366 patients had red, scaly skin, whichever of six look-alike diseases they had, so telling them apart takes a biopsy. Psoriasis is the most common, with 112 cases. Each patient has 10 clinical and 22 microscope features scored 0 to 3, plus age and family history, from a medical school in Ankara, Turkey; it is used to train models that diagnose skin disease.
+Nearly all of the 366 patients had red, scaly skin, whichever of six look-alike diseases they had, so telling them apart usually takes a biopsy. Psoriasis is the most common, with 112 cases. Each patient has 10 clinical and 22 microscope features scored 0 to 3, plus age and family history, from a medical school in Ankara, Turkey; it is used to train models that diagnose skin disease.
 
 ## Data
 
@@ -58,7 +58,4 @@ Scripts are in directory `scripts`
 `scripts/main.py`
 
 ## Licence
-Licensed under the [Public Domain Dedication and Licence][pddl] (assuming
-either no rights or public domain licence in source data).
-
-[pddl]: http://opendatacommons.org/licenses/pddl/1.0/
+The UCI Machine Learning Repository, where the data were first published, gives this [dataset](https://archive.ics.uci.edu/dataset/33/dermatology) under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/). Credit: Ilter and Guvenir, Dermatology, UCI Machine Learning Repository.

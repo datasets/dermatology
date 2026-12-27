@@ -1,7 +1,7 @@
 {
     "name": "dermatology",
     "title": "Skin disease diagnosis (dermatology)",
-    "description": "Nearly all of the 366 patients had red, scaly skin, whichever of six look-alike diseases they had, so telling them apart takes a biopsy. Psoriasis is the most common, with 112 cases. Each patient has 10 clinical and 22 microscope features scored 0 to 3, plus age and family history, from a medical school in Ankara, Turkey; it is used to train models that diagnose skin disease.",
+    "description": "Nearly all of the 366 patients had red, scaly skin, whichever of six look-alike diseases they had, so telling them apart usually takes a biopsy. Psoriasis is the most common, with 112 cases. Each patient has 10 clinical and 22 microscope features scored 0 to 3, plus age and family history, from a medical school in Ankara, Turkey; it is used to train models that diagnose skin disease.",
     "resources": [
         {
             "schema": {
@@ -231,15 +231,19 @@
     ],
     "licenses": [
         {
-            "title": "Open Data Commons Public Domain Dedication and Licence (PDDL)",
-            "name": "odc-pddl",
-            "path": "http://opendatacommons.org/licenses/pddl/"
+            "title": "Creative Commons Attribution 4.0 International",
+            "name": "CC-BY-4.0",
+            "path": "https://creativecommons.org/licenses/by/4.0/"
         }
     ],
     "sources": [
         {
             "title": "OpenML - dermatology",
             "path": "https://www.openml.org/d/35"
+        },
+        {
+            "title": "UCI Machine Learning Repository - Dermatology",
+            "path": "https://archive.ics.uci.edu/dataset/33/dermatology"
         }
     ],
     "views": [
